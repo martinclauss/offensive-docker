@@ -1,5 +1,5 @@
 # Changelog for Docker image
-<!--LATEST=0.3.3-->
+<!--LATEST=0.3.4-->
 
 ## 0.3.4
 
